@@ -2,10 +2,10 @@
 
 The repository uses one active workflow slot. Do not guess or restart an existing task.
 
-- **Task:** `NONE`
-- **Status:** `idle`
-- **Title:** No active task
-- **Next action:** Start the next task with continuity.py init.
+- **Task:** `skill-install-reverse-video-style-short`
+- **Status:** `active`
+- **Title:** Install and set up reverse-video + style-short skills
+- **Next action:** Ask the user for three video links and a one-line film idea
 - **Resume capsule:** [`workflows/current/RESUME.md`](workflows/current/RESUME.md)
 
 Run:

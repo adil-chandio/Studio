@@ -1,22 +1,22 @@
-# Resume capsule — NONE
+# Resume capsule — skill-install-reverse-video-style-short
 
-**Status:** `idle`  
-**Title:** No active task  
-**Style:** `studio-operation`  
+**Status:** `active`  
+**Title:** Install and set up reverse-video + style-short skills  
+**Style:** `skill-setup`  
 **Checkpoint sequence:** 0  
 **Last checkpoint:** none
 
 ## Goal
 
-No goal recorded.
+Install both free skills into .claude/skills, set them up from their READMEs, prove the measuring and rendering paths work, then build a Short in a new empty folder in the style of three user-supplied videos
 
 ## Acceptance criteria
 
-- None recorded.
+- [ ] doctor.py Ready; Remotion kit renders a still; user supplies 3 links + idea; Short built and looped
 
 ## Exact next action
 
-Start the next task with continuity.py init.
+Ask the user for three video links and a one-line film idea
 
 ## Running processes
 

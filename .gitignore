@@ -56,3 +56,8 @@ Thumbs.db
 *_FINAL.mp4
 *_master.mp4
 master_*.mp4
+
+# Claude Code skills installed from upstream (kelano86/reverse-video, kelano86/style-short).
+# Their code is small and reviewed; their venv, node_modules and models are not tracked.
+.claude/skills/*/.venv/
+.claude/skills/*/node_modules/

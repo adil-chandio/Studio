@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "task_id": "NONE",
-  "status": "idle",
-  "title": "No active task",
-  "style_id": null,
-  "goal": "",
-  "acceptance_criteria": [],
-  "started_at": null,
-  "updated_at": "2026-10-14T21:54:45Z",
+  "task_id": "skill-install-reverse-video-style-short",
+  "status": "active",
+  "title": "Install and set up reverse-video + style-short skills",
+  "style_id": "skill-setup",
+  "goal": "Install both free skills into .claude/skills, set them up from their READMEs, prove the measuring and rendering paths work, then build a Short in a new empty folder in the style of three user-supplied videos",
+  "acceptance_criteria": [
+    "doctor.py Ready; Remotion kit renders a still; user supplies 3 links + idea; Short built and looped"
+  ],
+  "started_at": "2026-12-07T18:58:38Z",
+  "updated_at": "2026-12-07T18:58:38Z",
   "checkpoint_sequence": 0,
-  "event_sequence": 0,
-  "journal_head": null,
+  "event_sequence": 2,
+  "journal_head": "e70124d03b1a217ef3d5dbe24deff434499322ad76a91d6ae668188461c91b1a",
   "last_checkpoint": null,
   "last_checkpoint_path": null,
-  "next_action": "Start the next task with continuity.py init.",
+  "next_action": "Ask the user for three video links and a one-line film idea",
   "running_processes": [],
   "remote_sync": {
-    "github": "not_configured",
-    "google_docs": "not_configured",
-    "google_drive": "not_configured",
-    "linear": "not_configured",
-    "notion": "not_configured"
-  },
-  "completed_task": "EMS-20261015-WF05-FOUNDATION",
-  "completion_checkpoint": "0006-20261014T215445Z"
+    "github": "pending",
+    "google_docs": "pending",
+    "google_drive": "pending",
+    "linear": "pending",
+    "notion": "pending"
+  }
 }

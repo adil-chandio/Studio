@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "algorithm": "sha256",
-  "generated_at": "2026-10-14T21:54:46+00:00",
+  "generated_at": "2026-12-07T18:58:40+00:00",
   "sparse_checkout_aware": true,
   "excludes": [
     ".git",
@@ -11,6 +11,358 @@
     "build/cache/output directories"
   ],
   "files": {
+    ".claude/skills/reverse-video/.gitattributes": {
+      "sha256": "9396bb7974521bb30a187b6e2909d96e090a3b6acd758b84e904a76a1337b030",
+      "size": 45
+    },
+    ".claude/skills/reverse-video/.gitignore": {
+      "sha256": "f4e91292b4a4fe4a9fb086633fba3f92dea2062bd47ba4d2dc842aad25ed5cc0",
+      "size": 71
+    },
+    ".claude/skills/reverse-video/LICENSE": {
+      "sha256": "296951d5c83eb4c9ca1179bbaa9a976bc9c46c5c319757bd45e59713eb35411d",
+      "size": 1067
+    },
+    ".claude/skills/reverse-video/README.md": {
+      "sha256": "da41ec557f09e71512033f011fd43bfc268ba2b27b4a81e7f311e391f3551f10",
+      "size": 7779
+    },
+    ".claude/skills/reverse-video/SKILL.md": {
+      "sha256": "06a44d263567591d7def5ea3a0b4d70a1a070feda3a3af5b776f23c4f63c9a4a",
+      "size": 17759
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/img/hook_5s.jpg": {
+      "sha256": "9de619e4c53f5ed5485da5f7b7f7b2bcbeff75898cab2e9af7a59e3426ac4a1b",
+      "size": 451895
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/img/pacing_map.png": {
+      "sha256": "88e7e23556268ad61d41b32ab47cbc42366d05e4631604405af74d48e0f2f649",
+      "size": 47239
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/img/palette.jpg": {
+      "sha256": "c1402504b0a275842bd612542386c024812bdb9c33940423096b3b2be5fdd737",
+      "size": 19210
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/img/shots_01.jpg": {
+      "sha256": "c815ffd40401e5438f2a1800221a84c343e02dac5c0da29f6f6152ad96797e1e",
+      "size": 504662
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/img/strip_0002.08s.jpg": {
+      "sha256": "4d54013419d53063f5f7c7100086f94ee39e1ce13630ac9a2f12ac7ca6ef8cf1",
+      "size": 144168
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/img/strip_0004.45s.jpg": {
+      "sha256": "bc3e8e4ac9b4290d647e27627710153ea81c0432ec99be436fe83de1fafdd700",
+      "size": 236019
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/img/strip_0007.85s.jpg": {
+      "sha256": "2138040a0dd39a70a447584c656e7915492da7996be264b82ce8b218d053b7a1",
+      "size": 249254
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/img/strip_0036.05s.jpg": {
+      "sha256": "b0cd80b2d591b7adb95f3ca9029f543cb5c07fbf122dab14142deaeec30e3950",
+      "size": 372221
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/style.json": {
+      "sha256": "da891c64749b63be7f1dc498f3f3bb239fc788c817c5d584f0c093c3dc6b76b7",
+      "size": 7185
+    },
+    ".claude/skills/reverse-video/examples/baptisteodonovan-5-repos/teardown.md": {
+      "sha256": "fb3350ba8a1185982c55c4856a0193f51c6ea8a8263e931b6905b62c559d44c2",
+      "size": 17013
+    },
+    ".claude/skills/reverse-video/references/checklist.md": {
+      "sha256": "38ba64b69cb7ca1bea2a0f7146918d8e1acac9f03d5ab276e6f000155e1fe850",
+      "size": 8588
+    },
+    ".claude/skills/reverse-video/references/style-spec.md": {
+      "sha256": "9e5b8521f0caa531dca3a5c1b6e9ceb915ce9c83a3a5b25fcbc60fce603d678f",
+      "size": 4077
+    },
+    ".claude/skills/reverse-video/references/teardown-template.md": {
+      "sha256": "6fa9cbd813fe1f7b2ba26396e903d25366bb07af9f536f78eb54c1d4e9c75ece",
+      "size": 3078
+    },
+    ".claude/skills/reverse-video/scripts/common.py": {
+      "sha256": "6b590b3592310c4f13a202b12cd4add01ef761e6873ff888c27482fd35b71e9e",
+      "size": 5542
+    },
+    ".claude/skills/reverse-video/scripts/compare.py": {
+      "sha256": "ab617ebce7deb15fe9a1e9eaf62a2d7ecfe0cbc2325db6f43c5b579496dde2ff",
+      "size": 4940
+    },
+    ".claude/skills/reverse-video/scripts/doctor.py": {
+      "sha256": "dcc67885a4392c06545a6460bafaa10e8062a3651ec477d179b4fe03ae20093d",
+      "size": 6085
+    },
+    ".claude/skills/reverse-video/scripts/fetch.py": {
+      "sha256": "28c8f0ec135c28c2bf99e57f4e2805325c8e45429337d2e0335d11a07631879b",
+      "size": 5657
+    },
+    ".claude/skills/reverse-video/scripts/listen.py": {
+      "sha256": "1c94eba4db60bf5483a4e36837ff1f8d7561b4abb6eaecbf1642905f088f6751",
+      "size": 22446
+    },
+    ".claude/skills/reverse-video/scripts/measure.py": {
+      "sha256": "bacae29af8c8dc3aeb72257c78b2f0058f888736bdfbf19a4dc937a3f9c36fef",
+      "size": 87686
+    },
+    ".claude/skills/reverse-video/scripts/requirements.txt": {
+      "sha256": "b3183ffd004f2798b0415073935dad9f9c61e84bb9a5565f75d9969cc20811c4",
+      "size": 845
+    },
+    ".claude/skills/reverse-video/scripts/strips.py": {
+      "sha256": "507ff2fe5d42066cfee5faeaf95adbffc5d72d96a94d87b69f7c7b530e9f32ba",
+      "size": 4883
+    },
+    ".claude/skills/style-short/.gitignore": {
+      "sha256": "ef6c205a3f34896841617513556afcb5164e231de1193214214eb190803ba9f4",
+      "size": 53
+    },
+    ".claude/skills/style-short/LICENSE": {
+      "sha256": "296951d5c83eb4c9ca1179bbaa9a976bc9c46c5c319757bd45e59713eb35411d",
+      "size": 1067
+    },
+    ".claude/skills/style-short/README.md": {
+      "sha256": "5d5f612f436014870ccb54ece93ba3506983cc13256cbc80a9fe6cad2b5518c9",
+      "size": 8307
+    },
+    ".claude/skills/style-short/SKILL.md": {
+      "sha256": "4cb5adee468f8d102726eca96bd731686193524dbe6b75b9e603c745129790cb",
+      "size": 15701
+    },
+    ".claude/skills/style-short/kit/.gitignore": {
+      "sha256": "86bf512b87c75636eb3250adbc6523f219d259758219cceab6f5fa6be3d1a5ea",
+      "size": 43
+    },
+    ".claude/skills/style-short/kit/package-lock.json": {
+      "sha256": "2df6fee85d54aa4288291f7a8d230480f3c2dffaea8b265a68ad8e68e9bc9333",
+      "size": 93298
+    },
+    ".claude/skills/style-short/kit/package.json": {
+      "sha256": "c654d35d484a6bd087a2fb495d848f239c36d76237993043b88ad546105b814f",
+      "size": 740
+    },
+    ".claude/skills/style-short/kit/public/fonts/ArchivoBlack-Regular.ttf": {
+      "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+      "size": 90988
+    },
+    ".claude/skills/style-short/kit/public/fonts/Inter-Black.ttf": {
+      "sha256": "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da",
+      "size": 419968
+    },
+    ".claude/skills/style-short/kit/public/fonts/Inter-Bold.ttf": {
+      "sha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+      "size": 420428
+    },
+    ".claude/skills/style-short/kit/public/fonts/OFL-ArchivoBlack.txt": {
+      "sha256": "ee73bba0c25355ccc23372d5dfde6083c32a9f6579bbe1deb2586cd16945f290",
+      "size": 4400
+    },
+    ".claude/skills/style-short/kit/public/fonts/OFL-Inter.txt": {
+      "sha256": "ca97b85cbcf276eb1b9e1ebb581489b604dfa8831dea1074268f7c9a43e607bc",
+      "size": 4563
+    },
+    ".claude/skills/style-short/kit/remotion.config.ts": {
+      "sha256": "8cc798b6fa6e4969db7841d1b9fc567ed925ae5195b62ff83fddd6964e0d0199",
+      "size": 329
+    },
+    ".claude/skills/style-short/kit/scripts/_common.py": {
+      "sha256": "12e4907cb2ea1dc60995f77a110a2109178182cf2ff1ee0486d81469473a5e4b",
+      "size": 6875
+    },
+    ".claude/skills/style-short/kit/scripts/cutspots.py": {
+      "sha256": "e9655b7c7ac31037ea76aa7988045c1c8af071c0bb0a64cda192e07b3c44a6b3",
+      "size": 1297
+    },
+    ".claude/skills/style-short/kit/scripts/detail.py": {
+      "sha256": "fdfa9bbb7c5bd53b30858de0eb1374754d8a6e60ff8f01c93dabbdb5b0ee55ec",
+      "size": 1918
+    },
+    ".claude/skills/style-short/kit/scripts/look.py": {
+      "sha256": "4151cba1ed7bbca0e54cf3045b8eeb13b70abc9db99c10b8378f5d316e3b3292",
+      "size": 1998
+    },
+    ".claude/skills/style-short/kit/scripts/mix.py": {
+      "sha256": "0669bdc6171cb5b1c77dffdf4f04ab77ab29c26cf634a4701b1c1a5eca6486b1",
+      "size": 7567
+    },
+    ".claude/skills/style-short/kit/scripts/music.py": {
+      "sha256": "8066e806a8a632a6e2132a2c4efd65d93cc070aab11f891fd7ab1e9ed7d2379f",
+      "size": 4052
+    },
+    ".claude/skills/style-short/kit/scripts/render.mjs": {
+      "sha256": "561bde32d7e452c165a5fb144dba0420f4b87dcf47cad68cdfc28e598fd59a9d",
+      "size": 2694
+    },
+    ".claude/skills/style-short/kit/scripts/sfx.py": {
+      "sha256": "bdf6545be0c4fe9379ff193dd12ff6502dec2649c7c502f8b0a1f4830d8f90c0",
+      "size": 2509
+    },
+    ".claude/skills/style-short/kit/scripts/sheet.py": {
+      "sha256": "daa2ea6ccbf0ff5093405de4d1aac928797964c6d3c59176922230b68bfac327",
+      "size": 1513
+    },
+    ".claude/skills/style-short/kit/scripts/side.py": {
+      "sha256": "25ad5b56e9bd9177af64cc53b6416a90585a3942a62e61eb702fb22c864dfd06",
+      "size": 2202
+    },
+    ".claude/skills/style-short/kit/scripts/stills.mjs": {
+      "sha256": "c3cbca3abed54a0be968810e2bf1ce10acb18585b4b9f3ac06ec5ad91f8dddfc",
+      "size": 2027
+    },
+    ".claude/skills/style-short/kit/scripts/tighten.py": {
+      "sha256": "8d5266f2db77315812ae65c3f0ebc6bb93685c41d1c3e294d620e50261281e0b",
+      "size": 11119
+    },
+    ".claude/skills/style-short/kit/scripts/tone.py": {
+      "sha256": "dadb13b148f16cdfec65d81020373c2882abcf0c99e73c21296034600d1dfd64",
+      "size": 1547
+    },
+    ".claude/skills/style-short/kit/scripts/voice.py": {
+      "sha256": "6907c4ee8ec5ec7179f575aa0354bdd50139c232596c9ebdc6228d3d17591f5b",
+      "size": 3263
+    },
+    ".claude/skills/style-short/kit/scripts/words.py": {
+      "sha256": "992ed31f7372833619839f74579b1135a49bb58e99de6af17de41f86e359730b",
+      "size": 2440
+    },
+    ".claude/skills/style-short/kit/src/Captions.tsx": {
+      "sha256": "76f44b3cf47123a83732e1118522373218f9997217db40e64f312ffc981e7d72",
+      "size": 3293
+    },
+    ".claude/skills/style-short/kit/src/Film.tsx": {
+      "sha256": "8e2d8bd5acae99fe0f7bf8b00c1de75cb6fa8f409b3160fe1e03d22b25d18920",
+      "size": 3243
+    },
+    ".claude/skills/style-short/kit/src/Root.tsx": {
+      "sha256": "a2ad7a0c4ab6cdc1c0405662b9ca9e0d8a8b92799c2af5ddad70795a4b7e51c4",
+      "size": 623
+    },
+    ".claude/skills/style-short/kit/src/SpeedLines.tsx": {
+      "sha256": "ac08589247a92becc4baf0d03df77a30b46ce9d0f4c884d15426cb10625cb1ba",
+      "size": 1927
+    },
+    ".claude/skills/style-short/kit/src/engine/cast.ts": {
+      "sha256": "daeaf52d23ce989e34c231b7f5026aaf0447b7ed63ab4772063c4d256b9f5540",
+      "size": 43643
+    },
+    ".claude/skills/style-short/kit/src/engine/core.ts": {
+      "sha256": "72c71f717fa53f64dcee0ac043fff1c7e3df58dc8d8c31a0e18bc069dfc09275",
+      "size": 16006
+    },
+    ".claude/skills/style-short/kit/src/engine/fireball.ts": {
+      "sha256": "bca771050731dc34a134098d449e0fbcf1987f9a3d5a72faf0f41e3e98d393d1",
+      "size": 14087
+    },
+    ".claude/skills/style-short/kit/src/engine/fx2.ts": {
+      "sha256": "9a22e1199bc755ceb77e3b0a41db9625d423f0302a66b8cda856f490855c9b6e",
+      "size": 21648
+    },
+    ".claude/skills/style-short/kit/src/engine/paint.ts": {
+      "sha256": "fb6608d8f5008151f900286305808e4e51013d6b5a8d4727eb8984021696ed4f",
+      "size": 25625
+    },
+    ".claude/skills/style-short/kit/src/engine/sky.ts": {
+      "sha256": "dfffa03bf93c4be807c944abf218024be2ee1364dad50de8b3a34fc82d1c61cd",
+      "size": 10999
+    },
+    ".claude/skills/style-short/kit/src/engine/util.ts": {
+      "sha256": "6154cbf0d096ceac3311f4e33109318ac25a2f5bb706b2117e3f683984334432",
+      "size": 3089
+    },
+    ".claude/skills/style-short/kit/src/engine/vfx.ts": {
+      "sha256": "6b9467080683302cf8e65a388ab20b7fd71cd57a208a35951c9508d8b24623e5",
+      "size": 21223
+    },
+    ".claude/skills/style-short/kit/src/films/index.ts": {
+      "sha256": "c62bdcd9f631e4297571e601934b36f0b17622dfde9569659863340f7486e96f",
+      "size": 375
+    },
+    ".claude/skills/style-short/kit/src/films/mill/film.ts": {
+      "sha256": "ae48f76bacafaf5b9818f6d5af6231e65edc9a901d3dff86831b543dbc203133",
+      "size": 93022
+    },
+    ".claude/skills/style-short/kit/src/films/mill/index.ts": {
+      "sha256": "d4421cd76dcb2919bb95ab87693e23433bca6c88805f17bcc9bd6d1e585ec454",
+      "size": 622
+    },
+    ".claude/skills/style-short/kit/src/films/mill/script.txt": {
+      "sha256": "bd439b9834b94da151a434c79733741beadf35cc96b37851442567483a45f734",
+      "size": 1050
+    },
+    ".claude/skills/style-short/kit/src/films/mill/sound.json": {
+      "sha256": "020ee561d98ed7f0f86093cd3fa17c0507f1bc11d9f2d6398489c49a8880cdd8",
+      "size": 916
+    },
+    ".claude/skills/style-short/kit/src/films/mill/voice.json": {
+      "sha256": "0d85360f3a0c4e97e2addbb6a5ad6072eda4aef90ca10a7aad156ddf4aa6949d",
+      "size": 204
+    },
+    ".claude/skills/style-short/kit/src/films/mill/words.json": {
+      "sha256": "d493355f759609fce759d3905518e25ed7ed537094b8619b98f632126d73e004",
+      "size": 12107
+    },
+    ".claude/skills/style-short/kit/src/films/mill/words_orig.json": {
+      "sha256": "080a25124bdda572d8f0c11366a2ac693659e937f633c44889743e574e74a5c4",
+      "size": 12103
+    },
+    ".claude/skills/style-short/kit/src/films/mill/world.ts": {
+      "sha256": "7f45826de7f751a11467680a86dfc6d985b1259b693f992a3479e65010117f9f",
+      "size": 130830
+    },
+    ".claude/skills/style-short/kit/src/films/starter/film.ts": {
+      "sha256": "798e532eb0ccad71821838f784c8ce6023e06a60ea9caaabaf5b54a801e45e9e",
+      "size": 25551
+    },
+    ".claude/skills/style-short/kit/src/films/starter/index.ts": {
+      "sha256": "a7f6c3ca4e5b464fd05f3db812125c67fd797915c5ddc015fc106eda431840b6",
+      "size": 1389
+    },
+    ".claude/skills/style-short/kit/src/films/starter/looks.ts": {
+      "sha256": "ceba38761d236a31b05da9b081c0debe1015683ae55bc29cdc9fe31879b7f31b",
+      "size": 8099
+    },
+    ".claude/skills/style-short/kit/src/films/starter/words.json": {
+      "sha256": "f571558fd1452001e71a5f53a5ca9468c0f328a4b81c90855a237e26857caf23",
+      "size": 1397
+    },
+    ".claude/skills/style-short/kit/src/films/starter/world.ts": {
+      "sha256": "f07b536a1a71c0f991b8e262b3a53bcfb08aa955b3d33a5b5cccddb63ae05067",
+      "size": 10497
+    },
+    ".claude/skills/style-short/kit/src/index.ts": {
+      "sha256": "8ad7cfb50e32546485a1a2ef5e468e5b6bdee2bc5c9b92d08882f96e3750b4a3",
+      "size": 109
+    },
+    ".claude/skills/style-short/kit/src/types.ts": {
+      "sha256": "d233ce992c80af5b6ab4f50473ce82fcb1dfab6d51e53ca58bd9aa26fb5ef4b2",
+      "size": 1917
+    },
+    ".claude/skills/style-short/kit/tsconfig.json": {
+      "sha256": "3321b42755f7973e59e8493c201020264ba22fd1b0264ecd807d99c10b1b94d0",
+      "size": 315
+    },
+    ".claude/skills/style-short/references/engine.md": {
+      "sha256": "e7d038f1f75821eadf19d21cd8f8a9e1ae611d750cf0c98f9da7c6b02bf6427d",
+      "size": 14111
+    },
+    ".claude/skills/style-short/references/loop.md": {
+      "sha256": "68e4640b9de2b05502f7fe2b92a26cb21ad4d2d49192ccbd001c51278087d8f7",
+      "size": 10241
+    },
+    ".claude/skills/style-short/references/sound.md": {
+      "sha256": "c5fc9f02c1854af357643dd840ef1511c37e1ff2f038a2b2338ee588b29508ee",
+      "size": 8969
+    },
+    ".claude/skills/style-short/references/story.md": {
+      "sha256": "0c337bf5e11a312375577a7680935309308ee528c47d578c16d4c5ba56ad593b",
+      "size": 4465
+    },
+    ".claude/skills/style-short/references/yours.md": {
+      "sha256": "c1db205f533bac15b3205eea949f8c32fa66eceb8f1be826e965ecb94be7fe6a",
+      "size": 5891
+    },
     ".editorconfig": {
       "sha256": "57c6e0b59ec87bb3ebda87eb74aa249477ac3150fabec82527823161f7909797",
       "size": 248
@@ -24,8 +376,8 @@
       "size": 867
     },
     ".gitignore": {
-      "sha256": "4a03a8415046b19af19ff05cdce6b31653d01a21aad3b89d6c01dc67731b0c25",
-      "size": 644
+      "sha256": "48f28f07c9e79b358a85dbd93efa64e62c792305de2831f840ad4292c0a44f24",
+      "size": 882
     },
     ".gitmodules": {
       "sha256": "1f235cdd8ca9b6884dfec35a43400f95d033f1bf17c8e3c14dd1738c74454809",
@@ -60,8 +412,8 @@
       "size": 602
     },
     "START_HERE.md": {
-      "sha256": "b945020e7b1e47155a92224373a64863815f3d94b1bf24fb1f1b2229599bf295",
-      "size": 527
+      "sha256": "fdd7e1bf1b8ea6ece357ee4bcc34672d6c780fd5f77edb806750a74adb273c4e",
+      "size": 618
     },
     "THIRD_PARTY.md": {
       "sha256": "93c5c7a02c95a671fb6638364ac724d4f29c46547da6ef2940460a98cd6861ad",
@@ -3723,6 +4075,10 @@
       "sha256": "0905473946f518f79f1aa091d107c08270224d45a82229cc750cd10cc3146e89",
       "size": 1645
     },
+    "tools/setup_skills.sh": {
+      "sha256": "0d7f32038e82ebb9976974f33c32c54deed226accc78b8c271f5e0a51d486d71",
+      "size": 7607
+    },
     "tools/studio.py": {
       "sha256": "2d0ce2678497d2f9f9dc53ab03b02a17c44e623fa79a48a8604cafdec167acf0",
       "size": 32882
@@ -3732,20 +4088,20 @@
       "size": 1025
     },
     "workflows/current/ACTIVE_TASK.json": {
-      "sha256": "d89ac16bc8297bc0e5300e0e4af87cf2330e7f58a582d83ff42bda1001bfeeb1",
-      "size": 745
+      "sha256": "0648b931360fd184043ab669e2f00b75c654c63e9a130b539e3d7b4a0fd16ad1",
+      "size": 1102
     },
     "workflows/current/CHAT_TRANSCRIPT.jsonl": {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size": 0
+      "sha256": "1c1f244f71e687be5ba9cb4a927269f9043eeb883d857c399e38767f3f693a06",
+      "size": 771
     },
     "workflows/current/JOURNAL.jsonl": {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size": 0
+      "sha256": "f972ccb98f2b8254261247bacaff64a80d516602aa237e77607426157b38d38d",
+      "size": 1399
     },
     "workflows/current/RESUME.md": {
-      "sha256": "f2af4face2c406fd38de37d47be93f8d822dee96e9ffd46fda17e67d92b8bfdd",
-      "size": 874
+      "sha256": "004571c884e1045794944df58eecc306d42da9254a80f7b6a3d8b4803124fc70",
+      "size": 1239
     },
     "workflows/templates/ACTIVE_TASK.example.json": {
       "sha256": "0fd232e4d5a48f64e175cb6c3d1c068fd94bdae9d4a867e44d0969e2ab5c201f",
