@@ -3,9 +3,9 @@
 The repository uses one active workflow slot. Do not guess or restart an existing task.
 
 - **Task:** `skill-install-reverse-video-style-short`
-- **Status:** `active`
+- **Status:** `rendering`
 - **Title:** Install and set up reverse-video + style-short skills
-- **Next action:** Ask the user for three video links and a one-line film idea
+- **Next action:** Wait for out/kitethief/full1.mp4, then run mix.py --film kite, check loudness, upload the master to Drive, present.
 - **Resume capsule:** [`workflows/current/RESUME.md`](workflows/current/RESUME.md)
 
 Run:
