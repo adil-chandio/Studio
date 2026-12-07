@@ -1,0 +1,10 @@
+{
+ "_about": "The mix for scripts/mix.py: the narration, our own synthesized bed (scripts/make_music.py), no effects yet. Times in seconds; events may name a word.",
+ "end": 109.63,
+ "music": "music.wav",
+ "bed_under": 19.5,
+ "voice_eq": "bass=g=1.5:f=150:w=0.7,highshelf=g=1.5:f=6500:w=0.7",
+ "lufs": -14,
+ "ceiling_db": -1.0,
+ "events": []
+}

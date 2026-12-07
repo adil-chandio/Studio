@@ -61,3 +61,7 @@ master_*.mp4
 # Their code is small and reviewed; their venv, node_modules and models are not tracked.
 .claude/skills/*/.venv/
 .claude/skills/*/node_modules/
+
+# This project's renders, rounds, node_modules and voice parts stay out of Git (large binaries;
+# the flow's convention: masters live in out/, which is ignored, and go to Drive for delivery)
+productions/*/out/

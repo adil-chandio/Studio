@@ -1,0 +1,35 @@
+  0.14   3.38  3.24s  Every spring this town tests its wind with kites
+  3.89   5.49  1.60s  The wind tower rings its bell and the kites that climb highest tell the millers what the season will be
+  5.99  13.32  7.33s  Every spring one kite comes back with its string cut
+ 13.86  14.99  1.12s  Nobody sees who cuts it
+ 15.45  17.54  2.09s  Nobody hears the bell ring twice
+ 18.01  19.34  1.33s  The town has a name for him
+ 19.83  20.66  0.84s  The Hill Thief
+ 21.13  26.61  5.48s  So this spring the kite maker tries something new
+ 27.09  28.99  1.90s  Her rule has always been simple a kite carries a name because the wind learns names
+ 29.46  30.32  0.86s  So she writes a name on every kite she sends up
+ 30.79  31.71  0.92s  Nine kites
+ 32.15  34.49  2.34s  Nine names
+ 35.05  39.55  4.50s  Nine nights
+ 40.01  42.93  2.92s  On the tenth night the tenth kite comes back with a name already written on it
+ 43.39  44.94  1.55s  A name she never wrote
+ 45.94  47.21  1.27s  So she follows the string
+ 47.70  48.54  0.84s  The string is red
+ 49.02  54.73  5.71s  It goes up past the last lamp past the last roof and it does not stop at the hill gate
+ 55.20  58.50  3.30s  Up there there is no thief
+ 59.01  60.41  1.40s  There is an old man sitting on a hill of kites
+ 60.91  65.45  4.54s  Forty years of them
+ 65.97  69.00  3.03s  Every string cut in this town ends at his hand
+ 69.52  70.36  0.84s  Forty years ago he flew the very first kite
+ 70.84  72.66  1.81s  The wind took it and the town took his name off the bell
+ 73.19  74.20  1.01s  So every spring he pulled one kite in
+ 74.70  84.29  9.60s  He cut the strings because a cut kite always comes home and a flying kite never does
+ 84.80  88.01  3.21s  He read the names written on them
+ 89.02  94.14  5.12s  Every name was a year the town had lived without him
+ 94.59  96.43  1.84s  So the kite maker ties her last string to his wrist and climbs back down the hill
+ 96.89  97.91  1.02s  And the whole town holds the string hand over hand and pulls
+ 98.35  99.07  0.72s  He is heavier than he looks
+ 99.51 102.73  3.22s  Forty years heavier
+103.22 105.95  2.73s  Now the town sends two kites every spring
+106.49 107.35  0.86s  One for the wind
+107.88 109.13  1.25s  One for the man on the hill
