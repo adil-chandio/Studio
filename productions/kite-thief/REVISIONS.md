@@ -72,3 +72,11 @@ still small: left as they are, because the wide is meant to make the town small)
 
 `out/kitethief/full1.mp4`, 1080x1920, `--quality 0`, about two hours on this box. Then `scripts/mix.py --film kite`
 (narration + the synthesized bed, mastered to -14 LUFS).
+
+## Round 9 — the mix and the master
+
+- `scripts/mix.py --film kite`: voice -19.0 LUFS, bed -25.2 -> bed 19.5 LU under the voice (bed gain -13.3 dB);
+  master -14.19 LUFS, -1.02 dBTP, LRA 2.70 (target -14.0, ceiling -1.0).
+- Picture-only render 126.6 MB (crf 18) -> delivery master re-encoded crf 24 + aac 160k, 45.2 MB, 3.3 Mbps
+  (the 100 MB upload ceiling). Same 109.63 s.
+- Two shots still read weakly in the final sheet and are left as known gaps: f1200 (at 45 s, the tenth-kite shot's dissolve) and f1400 (the gate's board cut by the frame edge). The story reads without them; both are camera or placement fixes, not engine work.
